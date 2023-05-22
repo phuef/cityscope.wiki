@@ -1,5 +1,5 @@
 # start server
-cd server
+cd server  
 npm run start
 
 # start website
